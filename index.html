@@ -1,443 +1,182 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Anas Tariq</title>
-    <meta name="description" content="Anas Tariq Portfolio" />
-    <meta name="”robots”" content="index, follow" />
-    <link rel="shortcut icon" href="assets/logo.ico" type="image/x-icon" />
-    <link
-      href="//maxcdn.bootstrapcdn.com/font-awesome/4.2.0/css/font-awesome.min.css"
-      rel="stylesheet"
-    />
-    <!-- <link href="/styles/fontawesome/css/fontawesome.css" rel="stylesheet" />
-    <link href="/styles/fontawesome/css/brands.css" rel="stylesheet" />
-    <link href="/styles/fontawesome/css/solid.css" rel="stylesheet" /> -->
-    <link rel="stylesheet" href="styles/styles.css" />
-    <!-- <script src="
-https://cdn.jsdelivr.net/npm/locomotive-scroll@4.0.6/dist/locomotive-scroll.min.js
-"></script> -->
-  </head>
-  <body>
-    <!-- header section -->
-    <header id="header">
-      <div class="container">
-        <nav>
-          <img
-            src="assets/logo.png"
-            alt="logo"
-            class="logo"
-            style="width: 3%"
-          />
-          <ul id="sidemenu">
-            <li><a href="#header">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#contact">Contact</a></li>
-            <i class="fas fa fa-times" onclick="closemenu()"></i>
-          </ul>
-          <i class="fas fa fa-bars" onclick="openmenu()"></i>
-        </nav>
-        <div class="header-text">
-          <h1>
-            Hi, I'm <span style="font-family: serif">Anas Tariq</span> <br />
-          </h1>
-          <p>Front-End Developer</p>
-          <a href="#projects" class="first-btn" style="font-size: 18px">
-            Explore Projects
-          </a>
-        </div>
-      </div>
-    </header>
-    <!----------------------- About Section ----------------------->
-    <section id="about">
-      <div class="container">
-        <div class="row">
-          <div class="about-col-1">
-            <img src="assets/anas.jpg" alt="me" />
-          </div>
-          <div class="about-col-2">
-            <h1 class="sub-title">About Me</h1>
-            <p>
-              Passionate and results-driven Front- end React Developer.
-              Committed to delivering exceptional user experiences through clean
-              and efficient code while staying at the forefront of technological
-              advancements and implementing best practices to deliver innovative
-              solutions. Eager to tackle new challenges, continuously expand
-              expertise, and contribute creativity to dynamic projects. Ready to
-              collaborate with innovative teams and contribute to cutting-edge
-              projects. Let's build something extraordinary together!
-            </p>
-            <div class="tabs">
-              <p class="tab-link active" onclick="opentab('skills')">Skills</p>
-              <p class="tab-link" onclick="opentab('education')">Education</p>
-              <p class="tab-link" onclick="opentab('experiences')">
-                Experiences
-              </p>
-            </div>
-            <div class="tab-content active" id="skills">
-              <ul class="main-about-list">
-                <li>
-                  <span>Front-End:</span><br />
-                  <div class="logos">
-                    <img src="assets/logos/html.png" alt="HTML" title="HTML" />
-                    <img src="assets/logos/css.png" alt="CSS" title="CSS" />
-                    <img
-                      src="assets/logos/js.png"
-                      alt="Javascript"
-                      title="Javascript"
-                    />
-                    <img
-                      src="assets/logos/ts.png"
-                      alt="Typescript"
-                      title="Typescript"
-                    />
-                    <img src="assets/logos/sass.png" alt="SASS" title="SASS" />
-                    <img
-                      src="assets/logos/bootstrap2.png"
-                      alt="Boostrap"
-                      title="Boostrap"
-                    />
-                    <img
-                      src="assets/logos/react.png"
-                      alt="ReactJs"
-                      title="ReactJs"
-                    />
-                    <img
-                      src="assets/logos/angular.png"
-                      alt="Angular"
-                      title="Angular"
-                    />
-                  </div>
-                </li>
-                <li>
-                  <span>Back-End:</span><br />
-                  <div class="logos">
-                    <img
-                      src="assets/logos/node2.png"
-                      alt="Nodejs"
-                      title="Nodejs"
-                    />
-                    <img
-                      src="assets/logos/postman.png"
-                      alt="Postman"
-                      title="Postman"
-                    />
-                  </div>
-                </li>
-                <li>
-                  <span>Database:</span><br />
-                  <div class="logos">
-                    <img
-                      src="assets/logos/mongodb.png"
-                      alt="MongoDB"
-                      title="MongoDB"
-                    />
-                  </div>
-                </li>
-                <li>
-                  <span>Testing:</span><br />
-                  <div class="logos">
-                    <img
-                      src="assets/logos/mocha.png"
-                      alt="Mocha"
-                      title="Mocha"
-                    />
-                    <img src="assets/logos/chai.png" alt="Chai" title="Chai" />
-                    <img
-                      src="assets/logos/jasmine.png"
-                      alt="Jasmine"
-                      title="Jasmine"
-                    />
-                    <img src="assets/logos/jest.png" alt="Jest" title="Jest" />
-                  </div>
-                </li>
-                <li>
-                  <span>Version Control:</span><br />
-                  <div class="logos">
-                    <img src="assets/logos/git.png" alt="Git" title="Git" />
-                    <img
-                      src="assets/logos/github2.png"
-                      alt="GitHub"
-                      title="GitHub"
-                    />
-                  </div>
-                </li>
-              </ul>
-            </div>
-            <div class="tab-content" id="education">
-              <ul class="main-about-list">
-                <li>
-                  <span>2023</span><br />
-                  Information Technology Institution (iTi), Aswan | Internship
-                  <br />
-                  MEAN\MERN Stack
-                </li>
-                <li>
-                  <span>2018</span><br />
-                  Faculty of Commerce and Business Administration, Helwan
-                  University, Cairo | Bachelor's degree <br />
-                  Applied Statistics
-                </li>
-              </ul>
-            </div>
-            <div class="tab-content" id="experiences">
-              <ul class="main-about-list">
-                <li>
-                  <span>Apr 2023 - Present</span><br />
-                  <h3>Refilex | Jiza, Egypt</h3>
-                  <ul style="list-style: inside">
-                    <li>
-                      Developed a conference and chat system "iSpeaker" using
-                      WebRTC, WebSocket, and other open source libraries.
-                    </li>
-                    <li>
-                      Participated in building LMS and ecommerce websites.
-                    </li>
-                    <li>Worked with agile methodology.</li>
-                    <li>
-                      Initiated React projects using MVC architecture for a
-                      clean and maintainable codebase.
-                    </li>
-                    <li>
-                      Implemented a simple yet effective CI/CD pipeline using
-                      GitHub Actions to automate building, and deployment
-                      processes.
-                    </li>
-                    <li>
-                      Designed and developed a meeting conference feature,
-                      enabling seamless video and audio ommunication, screen
-                      sharing, and real-time collaboration.
-                    </li>
-                    <li>
-                      Created a real-time chat application, incorporating
-                      features such as instant messaging, online presence
-                      indicators, and real-time updates.
-                    </li>
-                    <li>
-                      Handled RESTful API requests and responses, utilizing
-                      reusable models and implementing error handling for robust
-                      API integration.
-                    </li>
-                    <li>
-                      Utilized Bootstrap, SASS, and CSS modules to style
-                      websites, achieving visually appealing and responsive
-                      layouts with a modular and scalable approach.
-                    </li>
-                  </ul>
-                </li>
-                <li>
-                  <span>Jan 2019 - Mar 2021</span><br />
-                  <h3>EgyTwins | Jiza, Egypt</h3>
-                  <ul style="list-style: inside">
-                    <li>Collaborated on website design using Figma.</li>
-                    <li>
-                      Developed and maintained responsive and dynamic front-end
-                      websites.
-                    </li>
-                    <li>
-                      Refactored legacy code to improve readability, and
-                      maintainability, and modernize the codebase.
-                    </li>
-                    <li>
-                      Responsible for developing an ERP system, an online game,
-                      and a CRM system. Tasks include overseeing project
-                      lifecycles, optimizing business processes, crafting
-                      immersive user experiences, and managing customer
-                      interactions.
-                    </li>
-                  </ul>
-                </li>
-              </ul>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-    <!----------------------- Projects Section ----------------------->
-    <section id="projects">
-      <div class="container">
-        <h1 class="sub-title">Latest Projects</h1>
-        <div class="work-list">
-          <div class="work">
-            <img src="assets/projects/ispekaer.png" alt="iSpeaker" />
-            <div class="layer">
-              <h3>iSpeaker</h3>
-              <p>
-                Educational platform for courses, books, conference meeting, and
-                consultaion
-              </p>
-              <a target="_blank" href="https://ispeaker.refilex.com/"
-                ><i class="fas fa fa-external-link-alt fa-external-link"></i
-              ></a>
-            </div>
-          </div>
-          <div class="work">
-            <img src="assets/projects/renuterra.png" alt="Renuterra" />
-            <div class="layer">
-              <h3>
-                Renuterra | <span style="color: red">(Under Development)</span>
-              </h3>
-              <p>Trash & recycling company website</p>
-              <!-- <a target="_blank" href="#"
-                ><i class="fas fa fa-external-link-alt fa-external-link"></i
-              ></a> -->
-            </div>
-          </div>
-          <div class="work">
-            <img src="assets/projects/total.png" alt="TotalEngergies" />
-            <div class="layer">
-              <h3>TotalEngergies Egypt</h3>
-              <p>Integrated energy and petroleum company website</p>
-              <a target="_blank" href="https://totalenergies.eg/"
-                ><i class="fas fa fa-external-link-alt fa-external-link"></i
-              ></a>
-            </div>
-          </div>
-          <div class="work">
-            <img src="assets/projects/axcell.png" alt="Axcell" />
-            <div class="layer">
-              <h3>Axcell</h3>
-              <p>
-                Consulting firm that helps Entrepreneurs, Investors, lenders,
-                management, and corporate directors
-              </p>
-              <a target="_blank" href="https://axcellservice.com/"
-                ><i class="fas fa fa-external-link-alt fa-external-link"></i
-              ></a>
-            </div>
-          </div>
-          <div class="work">
-            <img src="assets/projects/plugn.png" alt="PLUGN" />
-            <div class="layer">
-              <h3>PLUGN</h3>
-              <p>
-                Educational technological solutions, products, services,
-                training and consultation to educational facilities’
-              </p>
-              <a target="_blank" href="https://plugn.xyz/"
-                ><i class="fas fa fa-external-link-alt fa-external-link"></i
-              ></a>
-            </div>
-          </div>
-          <div class="work">
-            <img src="assets/projects/ica.png" alt="ICA" />
-            <div class="layer">
-              <h3>Industrial Control Authority</h3>
-              <p>Egyptian quality control of industrial products website</p>
-              <a target="_blank" href="http://ica.gov.eg/"
-                ><i class="fas fa fa-external-link-alt fa-external-link"></i
-              ></a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-    <!----------------------- Contact Section ----------------------->
-    <section id="contact">
-      <div class="container">
-        <div class="row">
-          <div class="contact-info">
-            <h2 class="sub-title">Contact Me</h2>
-            <p>
-              <i class="fas fa fa-envelope"></i>
-              <a
-                href="mailto:anas.tali286@gmail.com"
-                style="color: var(--main-color)"
-                >anas.tali286@gmail.com</a
-              >
-            </p>
-            <p><i class="fas fa fa-phone"></i> +201550092413</p>
-            <div class="social-icons">
-              <a href="https://www.linkedin.com/in/anas-tariqq/"
-                ><i class="fab fa fa-linkedin"></i
-              ></a>
-              <a href="https://github.com/Anas-Tariq"
-                ><i class="fab fa fa-github"></i
-              ></a>
-            </div>
-            <a
-              href="assets/Anas Tariq - Front-end React Developer.pdf"
-              download
-              target="_blank"
-              class="second-btn"
-              >Download CV</a
-            >
-          </div>
-          <div class="contact-form">
-            <form name="submit-to-google-sheet">
-              <input type="text" name="Name" placeholder="Your Name" required />
-              <input
-                type="email"
-                name="Email"
-                placeholder="Your Email"
-                required
-              />
-              <textarea
-                name="Message"
-                id="message"
-                placeholder="Your Message"
-                rows="6"
-              ></textarea>
-              <button type="submit" class="first-btn">Submit</button>
-            </form>
-            <span id="res"></span>
-          </div>
-        </div>
-      </div>
-      <div class="copyright">
-        <p>
-          Thank you for your time
-          <i class="fas fa fa-heart" style="color: var(--main-color)"></i>, Have
-          a good day
-        </p>
-      </div>
-    </section>
-    <!-- About tabs behaivor -->
-    <script>
-      var tabLinks = document.getElementsByClassName("tab-link");
-      var tabContents = document.getElementsByClassName("tab-content");
-      function opentab(tabname) {
-        for (let link of tabLinks) {
-          link.classList.remove("active");
-        }
-        for (let content of tabContents) {
-          content.classList.remove("active");
-          event.currentTarget.classList.add("active");
-          document.getElementById(tabname).classList.add("active");
-        }
-      }
-    </script>
-    <!-- nav menu event in small screens -->
-    <script>
-      var sidemenu = document.getElementById("sidemenu");
-      function openmenu() {
-        sidemenu.style.right = "0";
-      }
-      function closemenu() {
-        sidemenu.style.right = "-200px";
-      }
-    </script>
-    <!-- From Script -->
-    <script>
-      const scriptURL =
-        "https://script.google.com/macros/s/AKfycbxgSa9YLBjiXR9EUeqgQOQzYJx6KhMat-V-fJikZD2dlPmRbpDdlBRVUAZ38_TVhUyn9w/exec";
-      const form = document.forms["submit-to-google-sheet"];
-      const msg = document.getElementById("res");
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Anas Tariq, frontend engineer · Candidate record</title>
+<meta name="description" content="Anas Tariq is a frontend engineer with 5+ years building React and TypeScript web applications: an omnichannel messaging inbox and shared components for a multi-tenant microfrontend platform.">
+<meta name="theme-color" content="#14224d" id="tc">
+<script>try{var d=document.documentElement,p=localStorage.getItem("ar-palette"),m=localStorage.getItem("ar-mode");if(!m)m=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";d.dataset.mode=m;if(p)d.dataset.palette=p}catch(e){}</script>
+<meta property="og:title" content="Anas Tariq, frontend engineer"><meta property="og:description" content="Real-time products with React. Check your role against my record."><meta property="og:type" content="website">
+<link rel="shortcut icon" href="assets/logo.ico" type="image/x-icon">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header class="bar">
+  <div class="w"><b>Anas Tariq</b>
+    <nav aria-label="Primary"><a href="#fit">Fit check</a><a href="#employment">Employment</a><a href="#files">Work</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav></div>
+</header>
 
-      form.addEventListener("submit", (e) => {
-        e.preventDefault();
-        fetch(scriptURL, { method: "POST", body: new FormData(form) })
-          .then((response) => {
-            msg.innerHTML = "Message sent successfully";
-            setTimeout(() => {
-              msg.innerHTML = "";
-            }, 5000);
-            form.reset();
-          })
-          .catch((error) => console.error("Error!", error.message));
-      });
-    </script>
-  </body>
+<main>
+  <section class="hero w" id="record" aria-labelledby="name">
+    <div class="record rise" id="rec">
+      <article class="sheet">
+        <figure class="photo"><img src="assets/anas.jpg" alt="Portrait of Anas Tariq" width="853" height="1280"></figure>
+        <div class="id">
+          <h1 id="name"><span class="nm">Anas Tariq</span><span class="pos">Frontend engineer</span></h1>
+          <p class="lead">I build React and TypeScript web applications: most recently an omnichannel messaging inbox, and shared components a multi-tenant platform reuses.</p>
+          <p class="ink2" style="margin-top:12px;max-width:40ch">I look for the simpler solution behind a requirement, and turn one-off features into components a whole platform can reuse.</p>
+          <span class="stamp" aria-label="Status: open to roles">Open to roles</span>
+        </div>
+        <div class="row">
+          <a class="btn" href="mailto:anas.tali286@gmail.com">Email Anas <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M3 10h13m-5-5 5 5-5 5"/></svg></a>
+          <a class="btn alt" href="#fit">Check your role against me</a>
+        </div>
+        <div class="fields">
+          <div class="f"><span class="lb">Experience</span><span class="v">5+ years with React, TypeScript and JavaScript</span></div>
+          <div class="f"><span class="lb">Currently at</span><span class="v">ExaCall, Dec 2024 to now</span></div>
+          <div class="f"><span class="lb">Based in</span><span class="v">Giza, Egypt</span></div>
+        </div>
+        <p class="formno">Form AT-26, copy 1 of 3. Copy 3 is this page.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="fit w" id="fit" aria-labelledby="fit-h">
+    <h2 id="fit-h" class="rise">Check your role against me</h2>
+    <p class="lead rise" style="margin-top:12px;max-width:40ch">Tick what the role needs. I'll stamp each need honestly.</p>
+    <div class="fitgrid">
+      <form class="sheet needs rise" id="needs" aria-label="Role requirements">
+        <span class="lb">Start from a typical role</span>
+        <div class="presets" role="group" aria-label="Presets">
+          <button type="button" class="pre" data-p="react">React product</button>
+          <button type="button" class="pre" data-p="rt">Real-time product</button>
+          <button type="button" class="pre" data-p="full">Full-stack</button>
+          <button type="button" class="pre" data-p="lead">Team lead</button>
+          <button type="button" class="pre" data-p="none">Clear</button>
+        </div>
+        <fieldset><legend>The role needs</legend><div class="ticks" id="ticks"></div></fieldset>
+      </form>
+      <div class="result rise" aria-live="polite" id="result"></div>
+    </div>
+  </section>
+
+  <section class="emp w" id="employment" aria-labelledby="emp-h">
+    <h2 id="emp-h" class="rise">Employment record</h2>
+    <div class="pin">
+      <div class="pinned" id="pinned" aria-label="Current entry of the employment record">
+        <div class="fields">
+          <div class="f h"><span class="lb">Employer</span><span class="v swap" id="p-emp">ExaCall</span></div>
+          <div class="f h"><span class="lb">Period</span><span class="v swap" id="p-per">Dec 2024 to now</span></div>
+          <div class="f"><span class="lb">Role</span><span class="v swap" id="p-role">Software Engineer (Frontend)</span></div>
+          <div class="f yel"><span class="lb">Main work</span><span class="v swap" id="p-work">Omnichannel inbox, its real-time layer, and shared components</span></div>
+        </div>
+        <span class="stamp swap" id="p-stamp" style="margin-top:20px;--c:var(--green);--r:-4deg">Current</span>
+      </div>
+      <ol class="steps" id="steps">
+        <li class="step" data-i="0"><span class="stamp mini" style="--c:var(--green);--r:-3deg">Current</span><span class="when">December 2024 to now</span><h3>ExaCall</h3>
+          <p>A Riyadh-based, multi-tenant, white-label B2B communication SaaS (VoIP, chat, campaigns, surveys), built as a microfrontend platform of 10 apps. I work in the Egypt development team of seven engineers: three frontend, three backend and one QA.</p>
+          <ul><li>Built and owned the omnichannel inbox frontend from scratch, unifying WhatsApp, Telegram, Instagram and Messenger in one agent workspace.</li><li>Designed its real-time event layer: 7 event types over public and private publish/subscribe channels.</li><li>Turned a table into a metadata-driven table and page system used in 8 of the 10 apps, and built the permission utility used in 9.</li><li>Configured per-tenant theming on CSS variables, so each organization gets its own look.</li><li>Assigned frontend lead duties for 3 to 4 weeks: reviewed and deployed pull requests, integrated new apps into the microfrontend shell, and coordinated with DevOps.</li></ul></li>
+        <li class="step" data-i="1"><span class="stamp mini" style="--c:var(--blue);--r:2deg">Past role</span><span class="when">April 2023 to November 2024</span><h3>Refilex</h3>
+          <p>A software house delivering client and in-house products. A team of two frontend, one backend, one QA, one UI/UX and one mobile engineer, working directly with the CTO.</p>
+          <ul><li>Set up the frontend architecture for new React applications: a real-time education platform, a point-of-sale app and a B2B recycling platform.</li><li>Owned the education platform's chat, live notifications and video rooms, and set up its Arabic and English RTL foundation.</li><li>Automated frontend deployments with GitHub Actions for 4 projects, so every merge after the initial setup deployed on its own.</li><li>Developed React and TypeScript admin dashboards for three client platforms.</li></ul></li>
+        <li class="step" data-i="2"><span class="stamp mini" style="--c:var(--amber);--r:-2deg">Early career</span><span class="when">January 2019 to March 2021</span><h3>EgyTwins</h3>
+          <p>A business software company: ERP, CRM and online gaming.</p>
+          <ul><li>Turned UI designs and business requirements into responsive frontend applications, and maintained them.</li><li>Reduced third-party library load with native implementations, and migrated legacy JavaScript to ES6+.</li><li>Handled post-sales technical support alongside the frontend work.</li></ul></li>
+      </ol>
+    </div>
+    <div class="edu rise">
+      <table>
+        <caption class="sr">Education and training</caption>
+        <thead><tr><th scope="col">When</th><th scope="col">Where</th><th scope="col">What</th></tr></thead>
+        <tbody>
+          <tr><td>Sep 2023 to Jan 2026</td><td>Cairo University</td><td>Diploma in Computer Science (postgraduate program, 60 credit hours), Faculty of Graduate Studies for Statistical Research. Completed while working.</td></tr>
+          <tr><td>Nov 2022 to Mar 2023</td><td>Information Technology Institute</td><td>Full Stack Web Development using MEARN Track (MongoDB, Express, Angular, React, Node.js).</td></tr>
+          <tr><td>2012 to 2018</td><td>Helwan University</td><td>Bachelor of Commerce &amp; Business Administration, Statistics Department.</td></tr>
+        </tbody>
+      </table>
+      <table style="margin-top:28px">
+        <caption class="sr">Additional experience</caption>
+        <thead><tr><th scope="col">When</th><th scope="col">Where</th><th scope="col">Additional experience</th></tr></thead>
+        <tbody>
+          <tr><td>Mar 2022 to Jan 2023</td><td>Huawei Mobile Services MENA</td><td>Customer Service Representative. Chat and WhatsApp support: the agent-side view behind my later inbox work.</td></tr>
+          <tr><td>Nov 2021 to Feb 2022</td><td>Raya CX</td><td>Customer Service Representative.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="own w" id="files" aria-labelledby="own-h">
+    <h2 id="own-h" class="rise">Owned and contributed</h2>
+    <div class="shelfnote rise"><p class="lead ink2" style="max-width:34ch">Eight files. Open one for the details.</p><p class="small ink2" style="max-width:44ch">Owned means I carried it. Contributed means I worked inside someone else's design. I also delivered features on an LMS, an e-commerce store and a healthcare portal.</p></div>
+    <div class="attached rise"><a href="assets/projects/ispekaer.png" target="_blank" rel="noopener"><img src="assets/projects/ispekaer.png" alt="Education platform sign-in screen" width="1918" height="922" loading="lazy"><span>Education platform, sign-in screen (now offline)</span></a><a href="assets/projects/renuterra.png" target="_blank" rel="noopener"><img src="assets/projects/renuterra.png" alt="Recycling platform website" width="1920" height="920" loading="lazy"><span>Recycling platform, website</span></a></div>
+    <div class="spines rise" id="spines" role="group" aria-label="Project files"></div>
+    <div class="attach" id="attach" aria-live="polite"><div><div class="slip" id="slip"></div></div></div>
+  </section>
+
+  <div class="skills" id="skills">
+    <div class="w">
+      <section aria-labelledby="sk-h">
+        <h2 id="sk-h" class="rise">Skills, graded</h2>
+        <div class="matrix rise" id="matrix"></div>
+        <p class="grow">Deepening next: TypeScript, testing, accessibility, performance measurement and system design.</p>
+      </section>
+      <section aria-labelledby="tl-h" style="margin-top:clamp(40px,6vw,64px)"><h2 id="tl-h" style="font-size:var(--step-lead);line-height:1.1;letter-spacing:-.01em">Tools I work in</h2><p style="margin-top:10px;max-width:60ch">Jira, Trello, Figma, Adobe XD, Zeplin, Postman, GitHub, DigitalOcean and Easypanel.</p></section>
+    </div>
+  </div>
+
+  <section class="proof" aria-labelledby="pr-h">
+    <div class="list" id="list">
+      <h2 id="pr-h">Where I've worked and studied</h2>
+      <p><span class="k">Worked at</span>ExaCall&nbsp;·&nbsp;Refilex&nbsp;·&nbsp;EgyTwins</p>
+      <p><span class="k">Studied at</span>Cairo University&nbsp;·&nbsp;Information Technology Institute&nbsp;·&nbsp;Helwan University</p>
+      <p><span class="k">Speaks</span>Arabic (native)&nbsp;·&nbsp;English (professional working proficiency)</p>
+    </div>
+  </section>
+
+  <section class="contact" id="contact" aria-labelledby="ct-h">
+    <div class="in">
+      <div class="visit">
+        <h2 id="ct-h">Return this form to</h2>
+        <dl>
+          <div><dt>Email</dt><dd><a href="mailto:anas.tali286@gmail.com">anas.tali286@gmail.com</a></dd></div>
+          <div><dt>Phone</dt><dd><a href="tel:+201550092413">+20 155 009 2413</a></dd></div>
+          <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/anas-tariqq/" target="_blank" rel="noopener">anas-tariqq</a></dd></div>
+          <div><dt>GitHub</dt><dd><a href="https://github.com/Anas-Tariq" target="_blank" rel="noopener">Anas-Tariq</a></dd></div>
+        </dl>
+        <a class="btn" href="mailto:anas.tali286@gmail.com?subject=Frontend%20Engineer%20role">Email Anas</a>
+        <div class="tear">
+          <div class="tag" id="tag" role="button" tabindex="0" aria-label="Tear-off tag: drag right to copy the email address, or press Enter">
+            <span>Tear off to copy my email</span>
+            <svg viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square" aria-hidden="true"><path d="M3 13h18m-7-7 7 7-7 7"/></svg>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="w">
+    <b>Anas Tariq</b>
+    <p>Form AT-26, copy 1 of 3. This page is a portfolio set as a form. The fit check answers from my own graded skills; nothing is sent anywhere. Change the colours or switch to dark mode with the buttons at the bottom left.</p>
+    
+  </div>
+</footer>
+
+<div class="theme" role="group" aria-label="Appearance">
+  <button type="button" class="tbtn" id="pal" aria-label="Change colour palette"><span class="sw3" aria-hidden="true"><i></i><i></i><i></i></span></button>
+  <button type="button" class="tbtn" id="mode" aria-label="Switch to dark mode" aria-pressed="false">
+    <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg>
+    <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4m0-14.2-1.4 1.4M6.3 17.7l-1.4 1.4"/></svg>
+  </button>
+</div>
+<div id="toasts" role="status" aria-live="polite"></div>
+<div class="tip" id="tip" role="tooltip"></div>
+
+<script src="js/projects.js"></script>
+<script src="js/main.js"></script>
+</body>
 </html>
